@@ -1,0 +1,135 @@
+/* Estilo geral da página */
+body {
+    background-color: #121212; /* Fundo escuro */
+    color: #e0e0e0; /* Cor de texto padrão */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo do cabeçalho */
+.header {
+    background-color: #1f1f1f;
+    color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    color: #00bcd4; /* Cor de destaque */
+}
+
+.header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px;
+}
+
+.header nav ul li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.header nav ul li a:hover {
+    color: #00bcd4;
+}
+
+/* Estilo da seção principal de conteúdo */
+.conteudo-principal {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.conteudo-principal h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #00bcd4;
+    margin-bottom: 50px;
+    border-bottom: 2px solid #00bcd4;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+/* Estilo do container de cards (ajustado para CSS Grid) */
+.container-cards,
+.listaDeCards {
+    display: grid;
+    /* Colunas responsivas que se ajustam automaticamente */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Estilo do card de projetos */
+.card {
+    background-color: #242424;
+    color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* Garante uma altura mínima para todos os cards */
+    min-height: 300px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+}
+
+.card h3 {
+    color: #e0e0e0;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #c4c4c4;
+    font-size: 0.9rem;
+}
+
+.card_footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.card_icones {
+    color: #00bcd4; /* Cor de destaque para os ícones */
+    font-size: 1.5rem;
+    display: flex;
+    gap: 15px;
+}
+
+.card_botao {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-color: #00bcd4;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+}
+
+.card_botao:hover {
+    background-color: #0097a7; /* Tom mais escuro no hover */
+}

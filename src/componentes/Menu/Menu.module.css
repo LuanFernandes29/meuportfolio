@@ -1,0 +1,27 @@
+.navegacao {
+    background-color: #0a3d62;
+    color: #f5fbf9;
+    height: 15vh;
+    padding: 0 4rem;
+    
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    
+    border-bottom: none; /* Esta linha remove a borda indesejada */
+    box-shadow: none;    /* Esta linha remove qualquer sombra que possa ser a causa */
+}
+
+.lg {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.navLinks {
+    display: flex; 
+    gap: 2rem; 
+}
+
+li {
+    list-style-type: none;
+}

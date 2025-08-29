@@ -1,0 +1,35 @@
+.footer {
+    background-color: #1f1f1f;
+    color: #c4c4c4;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #333;
+    
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 1000;
+  }
+  
+  body {
+    padding-bottom: 70px;
+  }
+  .icon {
+
+    font-size: 1.8rem;
+
+    color: #c4c4c4;
+
+    transition: color 0.3s ease;
+
+  }
+
+  
+
+  .icon:hover {
+
+    color: #00bcd4; /* Cor de destaque ao passar o mouse */
+
+  }
