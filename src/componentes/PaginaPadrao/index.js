@@ -1,8 +1,7 @@
-// src/componentes/PaginaPadrao/index.jsx
 
 import { Outlet } from 'react-router-dom';
 import Menu from '../Menu';
-import styles from './PaginaPadrao.module.css'; // Use o styles
+import styles from './PaginaPadrao.module.css';
 
 import Footer from 'componentes/Footer';
 

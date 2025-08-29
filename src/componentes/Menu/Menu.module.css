@@ -8,8 +8,8 @@
     justify-content: space-between; 
     align-items: center; 
     
-    border-bottom: none; /* Esta linha remove a borda indesejada */
-    box-shadow: none;    /* Esta linha remove qualquer sombra que possa ser a causa */
+    border-bottom: none; 
+    box-shadow: none;    
 }
 
 .lg {

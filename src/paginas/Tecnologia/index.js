@@ -9,7 +9,7 @@ function Tecnologia() {
         <section className={styles.tecnologias}>
             <h2>Tecnologias que domino</h2>
             <div className={styles.listaDeCards}>
-                {/* Card para HTML */}
+             
                 <div className={styles.card}>
                     <div className={styles.icone}>
                         <FaHtml5 />
@@ -18,7 +18,7 @@ function Tecnologia() {
                     <p>Linguagem de marcação para estruturar o conteúdo de páginas web.</p>
                 </div>
 
-                {/* Card para CSS */}
+              
                 <div className={styles.card}>
                     <div className={styles.icone}>
                         <FaCss3Alt />
@@ -27,7 +27,7 @@ function Tecnologia() {
                     <p>Linguagem de estilo para design, layout e aparência de páginas.</p>
                 </div>
 
-                {/* Card para JavaScript */}
+    
                 <div className={styles.card}>
                     <div className={styles.icone}>
                         <FaJs />
@@ -36,7 +36,7 @@ function Tecnologia() {
                     <p>Linguagem de programação para interatividade e lógica em websites.</p>
                 </div>
 
-                {/* Card para React */}
+    
                 <div className={styles.card}>
                     <div className={styles.icone}>
                         <FaReact />
@@ -45,7 +45,7 @@ function Tecnologia() {
                     <p>Biblioteca JavaScript para construir interfaces de usuário.</p>
                 </div>
 
-                {/* Card para C# */}
+        
                 <div className={styles.card}>
                     <div className={styles.icone}>
                         <TbBrandCSharp />
@@ -54,7 +54,7 @@ function Tecnologia() {
                     <p>Linguagem versátil para desenvolvimento de back-end e jogos.</p>
                 </div>
 
-                {/* Card para SQL */}
+
                 <div className={styles.card}>
                     <div className={styles.icone}>
                         <FaDatabase />

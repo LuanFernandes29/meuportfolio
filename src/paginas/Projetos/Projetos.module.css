@@ -13,9 +13,9 @@
 }
 .container {
     display: flex;
-    justify-content: center; /* Centraliza horizontalmente */
-    align-items: center;     /* Centraliza verticalmente */
-    height: 100vh;           /* Define a altura do contêiner, por exemplo, a altura da tela */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;    
 }
 
 .loader {

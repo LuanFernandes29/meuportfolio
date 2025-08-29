@@ -4,7 +4,7 @@ import { FaHtml5, FaCss3Alt, FaReact, FaJs, FaArrowRight } from "react-icons/fa"
 import { TbBrandCSharp } from "react-icons/tb";
 
 
-function Card({ titulo, url, linguagem }) { // <--- Receba a propriedade 'linguagem'
+function Card({ titulo, url, linguagem }) { 
     return (
         <section className={styles.card}>
             <h3>{titulo}</h3>

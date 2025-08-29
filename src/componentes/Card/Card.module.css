@@ -1,13 +1,11 @@
-/* Estilo geral da página */
 body {
-    background-color: #121212; /* Fundo escuro */
-    color: #e0e0e0; /* Cor de texto padrão */
+    background-color: #121212; 
+    color: #e0e0e0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
 }
 
-/* Estilo do cabeçalho */
 .header {
     background-color: #1f1f1f;
     color: #fff;
@@ -20,7 +18,7 @@ body {
 
 .header h1 {
     font-size: 1.8rem;
-    color: #00bcd4; /* Cor de destaque */
+    color: #00bcd4;
 }
 
 .header nav ul {
@@ -42,7 +40,6 @@ body {
     color: #00bcd4;
 }
 
-/* Estilo da seção principal de conteúdo */
 .conteudo-principal {
     padding: 50px 20px;
     max-width: 1200px;
@@ -59,16 +56,13 @@ body {
     display: inline-block;
 }
 
-/* Estilo do container de cards (ajustado para CSS Grid) */
 .container-cards,
 .listaDeCards {
     display: grid;
-    /* Colunas responsivas que se ajustam automaticamente */
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 30px;
 }
 
-/* Estilo do card de projetos */
 .card {
     background-color: #242424;
     color: #fff;
@@ -80,7 +74,6 @@ body {
     align-items: center;
     justify-content: space-between;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    /* Garante uma altura mínima para todos os cards */
     min-height: 300px;
 }
 
@@ -109,7 +102,7 @@ body {
 }
 
 .card_icones {
-    color: #00bcd4; /* Cor de destaque para os ícones */
+    color: #00bcd4;
     font-size: 1.5rem;
     display: flex;
     gap: 15px;
@@ -131,5 +124,5 @@ body {
 }
 
 .card_botao:hover {
-    background-color: #0097a7; /* Tom mais escuro no hover */
+    background-color: #0097a7;
 }

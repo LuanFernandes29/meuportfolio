@@ -1,22 +1,21 @@
-/* Estilo base do link */
+
 .link {
     font-size: 1.5rem;
     line-height: 1.5rem;
-    color: #f5fbf9; /* Branco suave para o texto */
+    color: #f5fbf9;
     text-decoration: none;
     transition: all 0.3s ease-in-out;
 }
 
-/* Efeito ao passar o mouse (hover) */
+
 .link:hover {
-    color: #00c4b4; /* Verde-água vibrante no hover */
+    color: #00c4b4;
 }
 
-/* Estilo para o link da página atual (ativo) */
+
 .linkDestacado {
     font-weight: bold;
-    color: #00c4b4; /* Verde-água para o texto ativo */
+    color: #00c4b4;
 }
 
-/* Adiciona o sublinhado ao passar o mouse e no link ativo */
 
